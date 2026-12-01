@@ -18,7 +18,7 @@ COPY src ./src
 RUN uv sync --locked --no-dev --no-editable
 
 # --- Runtime stage: only Python and the virtualenv, no uv, no build tools ---
-FROM python:3.13-slim-trixie
+FROM python:3.15-slim-trixie
 
 # Links the ghcr.io package to its GitHub repository.
 LABEL org.opencontainers.image.source="https://github.com/SamuelPoirier-Dev/lifelog-mcp"
